@@ -19,6 +19,16 @@ if command -v apt-get >/dev/null 2>&1; then
     . /etc/os-release
     case "$ID:$VERSION_CODENAME" in
         ubuntu:noble)
+            check_deb libsasl2-modules-db 2.1.28+dfsg1-5ubuntu3.2
+            check_deb libsasl2-2 2.1.28+dfsg1-5ubuntu3.2
+            check_deb libkrb5support0 1.20.1-6ubuntu2.12
+            check_deb libkrb5-3 1.20.1-6ubuntu2.12
+            check_deb libk5crypto3 1.20.1-6ubuntu2.12
+            check_deb libgssapi-krb5-2 1.20.1-6ubuntu2.12
+            check_deb libexpat1 2.6.1-2ubuntu0.8
+            check_deb icu-devtools 74.2-1ubuntu3.2
+            check_deb libicu-dev 74.2-1ubuntu3.2
+            check_deb libicu74 74.2-1ubuntu3.2
             check_deb libc6 2.39-0ubuntu8.12
             check_deb libc-bin 2.39-0ubuntu8.12
             check_deb libc6-dev 2.39-0ubuntu8.12
@@ -26,12 +36,14 @@ if command -v apt-get >/dev/null 2>&1; then
             check_deb apt 2.8.4ubuntu0.1
             check_deb libpcre2-8-0 10.42-4ubuntu2.2
             check_deb zlib1g 1:1.3.dfsg-3.1ubuntu2.3
-            check_deb ca-certificates 20260816ubuntu0.24.04.2
+            check_deb ca-certificates 20261130ubuntu0.24.04.1
             check_deb libsystemd0 255.4-1ubuntu8.18
             check_deb libudev1 255.4-1ubuntu8.18
             check_deb perl-base 5.38.2-3.2ubuntu0.7
             check_deb liblzma5 5.6.1+really5.4.5-1ubuntu0.4 ;;
         debian:trixie)
+            check_deb passwd 1:4.17.4-2+deb13u1
+            check_deb login.defs 1:4.17.4-2+deb13u1
             check_deb libzstd1 1.5.7+dfsg-1+deb13u1
             check_deb zstd 1.5.7+dfsg-1+deb13u1
             check_deb libcares2 1.34.9-1~deb13u1
